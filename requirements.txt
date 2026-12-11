@@ -1,0 +1,6 @@
+torch
+gradio
+rdkit
+matplotlib
+numpy
+pillow
